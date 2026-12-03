@@ -1,0 +1,28 @@
+{
+  "compilerOptions": {
+    "target": "ES2019",
+    "lib": [
+      "DOM",
+      "ES2020"
+    ],
+    "module": "none",
+    "outFile": "dist/game.js",
+    "strict": true,
+    "removeComments": false,
+    "noEmitOnError": true
+  },
+  "files": [
+    "src/ink.ts",
+    "src/scenery.ts",
+    "src/architecture.ts",
+    "src/characters.ts",
+    "src/audio.ts",
+    "src/world.ts",
+    "src/courses.ts",
+    "src/race-art.ts",
+    "src/records.ts",
+    "src/renderer.ts",
+    "src/controls.ts",
+    "src/game.ts"
+  ]
+}
